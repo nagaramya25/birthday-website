@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Tulasi ❤️</title>
+
+    <meta name="theme-color" content="#081120">
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-heart">
+            ❤️
+        </div>
+
+
+        <h1>
+            A Special Memory Awaits...
+        </h1>
+
+
+        <p>
+            Made with love ❤️
+        </p>
+
+
+    </div>
+
+</div>
+<div class="journey-button">
+
+    <button onclick="startJourney()">
+        Begin Our Journey ❤️
+    </button>
+
+</div>
+
+<!-- ======================================================
+BACKGROUND EFFECTS
+====================================================== -->
+
+<div id="background">
+
+    <div id="stars"></div>
+
+    <div id="aurora"></div>
+
+    <div id="sparkles"></div>
+
+    <div id="rose-petals"></div>
+
+    <div id="butterflies"></div>
+
+    <div id="balloons"></div>
+
+    <div id="fireflies"></div>
+
+    <div id="hearts"></div>
+
+    <div id="shooting-stars"></div>
+
+    <div id="confetti"></div>
+
+    <canvas id="fireworksCanvas"></canvas>
+
+</div>
+
+<!-- ======================================================
+BACKGROUND MUSIC
+====================================================== -->
+
+<audio id="bgMusic" loop preload="auto" playsinline>
+
+    <source src="assets/music/birthday-song.mp3" type="audio/mpeg">
+
+</audio>
+
+<button id="musicBtn" aria-label="Toggle background music">
+
+    ♪
+
+</button>
+
+<!-- ======================================================
+LOADING SCREEN
+====================================================== -->
+
+<section id="loader" class="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-circle"></div>
+
+        <h2>
+
+            Preparing Something Special...
+
+        </h2>
+
+        <div class="progress-container">
+
+            <div id="progressBar"></div>
+
+        </div>
+
+        <p id="loadingPercent">
+
+            0%
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+INTRO STORY
+====================================================== -->
+
+<section id="storySection" class="hidden">
+
+    <div class="story-box">
+
+        <p class="story-line">
+
+            Every friendship begins with a hello...
+
+        </p>
+
+        <p class="story-line">
+
+            Some friendships become family...
+
+        </p>
+
+        <p class="story-line">
+
+            Some memories become forever...
+
+        </p>
+
+        <p class="story-line">
+
+            This story is dedicated to...
+
+        </p>
+
+        <h1 class="story-name">
+
+            Tulasi ❤️
+
+        </h1>
+
+        <button id="continueStory">
+
+            Continue
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+PASSWORD
+====================================================== -->
+
+<section id="passwordSection" class="hidden">
+
+    <div class="glass-card">
+
+        <h2>
+
+            Private Memory Collection
+
+        </h2>
+
+        <p>
+
+            Enter the secret password
+
+        </p>
+
+        <input
+            type="password"
+            id="passwordInput"
+            placeholder="Password">
+
+        <button id="unlockBtn">
+
+            Unlock
+
+        </button>
+
+        <p id="passwordMessage"></p>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+MAIN CONTENT
+====================================================== -->
+
+<main id="mainContent" class="hidden">
+
+<!-- ======================================================
+HERO
+====================================================== -->
+
+<section id="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="hero-small">
+
+            Happy Birthday
+
+        </p>
+
+        <h1>
+
+            Tulasi
+
+        </h1>
+
+        <h2>
+
+            A Story Written By Memories
+
+        </h2>
+
+        <button id="exploreBtn">
+
+            Begin Journey
+
+        </button>
+
+    </div>
+
+    <div class="scrollIndicator">
+
+        ↓
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+GIFT SECTION
+====================================================== -->
+
+<section id="giftSection">
+
+    <h2>
+
+        A Small Surprise
+
+    </h2>
+
+    <div id="giftBox">
+
+        <div class="lid"></div>
+
+        <div class="box"></div>
+
+        <div class="ribbonX"></div>
+
+        <div class="ribbonY"></div>
+
+    </div>
+
+    <p>
+
+        Click the gift...
+
+    </p>
+
+</section>
+
+<!-- ======================================================
+CAKE
+====================================================== -->
+
+<section id="cakeSection">
+
+    <h2>
+
+        Make A Wish
+
+    </h2>
+
+    <div id="cake">
+
+        <div class="candles">
+
+            <span class="candle"></span>
+
+            <span class="candle"></span>
+
+            <span class="candle"></span>
+
+            <span class="candle"></span>
+
+            <span class="candle"></span>
+
+        </div>
+
+        <div class="cake-body"></div>
+
+    </div>
+
+    <p>
+
+        Blow out every candle...
+
+    </p>
+
+</section>
+
+<!-- ======================================================
+VIDEO MEMORY
+====================================================== -->
+
+<section id="videoSection">
+
+    <h2>
+
+        Our Special Video Memory
+
+    </h2>
+
+    <div class="video-wrapper">
+
+        <video controls muted playsinline src="assets/images/memories/VID-20250606-WA0282.mp4"></video>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+PHOTO GALLERY
+====================================================== -->
+
+<section id="gallerySection">
+
+    <h2>
+
+        Beautiful Memories
+
+    </h2>
+
+    <div class="gallery">
+
+        <div class="photo-card">
+
+            <img src="assets/images/memories/photo1.jpeg">
+
+        </div>
+
+        <div class="photo-card">
+
+            <img src="assets/images/memories/photo2.jpeg">
+
+        </div>
+
+        <div class="photo-card">
+
+            <img src="assets/images/memories/photo3.jpeg">
+
+        </div>
+
+        <div class="photo-card">
+
+            <img src="assets/images/memories/photo4.jpeg">
+
+        </div>
+
+        <div class="photo-card">
+
+            <img src="assets/images/memories/photo5.jpeg">
+
+        </div>
+
+        <div class="photo-card">
+
+            <img src="assets/images/memories/photo6.jpeg">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Fullscreen -->
+
+<div id="lightbox">
+
+    <span id="closeLightbox">
+
+        ×
+
+    </span>
+
+    <img id="lightboxImage">
+
+</div>
+<!-- ======================================================
+MEMORY TIMELINE
+====================================================== -->
+
+<section id="timelineSection">
+
+    <h2 class="section-title">Our Journey Together</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <span class="timeline-date">T17 • August 2024</span>
+                <h3>First Meeting</h3>
+                <p>The beginning of our beautiful journey together.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <span class="timeline-date">Best Moments</span>
+                <h3>Oxygen Park + Library + Bliss</h3>
+                <p>Small days, big smiles, and memories that still feel warm.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <span class="timeline-date">Bliss • January 2025</span>
+                <h3>Unforgettable Day</h3>
+                <p>The day we made memories that will stay with us forever.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+ENVELOPE + LETTER
+====================================================== -->
+
+<section class="letter-section">
+
+    <div class="letter-container">
+
+        <h2>
+            A Letter From My Heart ❤️
+        </h2>
+
+
+        <div class="letter-box">
+
+            <p id="typed-letter"></p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<section class="cake-section">
+
+    <h2>
+        Make A Wish, Tulasi ❤️
+    </h2>
+
+
+    <div class="cake">
+
+        <div class="candle">
+            <div class="flame"></div>
+        </div>
+
+        <div class="cake-top"></div>
+
+        <div class="cake-body">
+
+            <div class="cream"></div>
+
+        </div>
+
+
+    </div>
+
+
+    <button id="blow-btn">
+        Blow Candles ✨
+    </button>
+
+
+    <p id="wish-message">
+
+        Your birthday wish is ready ❤️
+
+    </p>
+
+
+</section>
+
+<section class="memories-section">
+
+    <h2 class="section-title">
+        Our Beautiful Memories ❤️
+    </h2>
+
+    <p class="section-subtitle">
+        Every picture holds a story ✨
+    </p>
+
+    <div class="gallery">
+        <!-- Photos will load automatically -->
+    </div>
+
+</section>
+
+<section class="journey-section">
+
+    <h2 class="section-title">
+        Our Journey ❤️
+    </h2>
+
+    <div class="timeline">
+
+        <div class="memory">
+            <div class="memory-image">
+                <img src="assets/images/memories/photo1.jpeg">
+            </div>
+
+            <div class="memory-text">
+                <h3>The Beginning ✨</h3>
+                <p>
+                    Some beautiful memories are created without planning.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="memory">
+
+            <div class="memory-image">
+                <img src="assets/images/memories/photo20.jpeg">
+            </div>
+
+            <div class="memory-text">
+                <h3>Beautiful Moments 🌹</h3>
+                <p>
+                    Every smile became a precious memory.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="memory">
+
+            <div class="memory-image">
+                <img src="assets/images/memories/photo50.jpeg">
+            </div>
+
+            <div class="memory-text">
+                <h3>Forever Memories ❤️</h3>
+                <p>
+                    The best moments are the ones we never forget.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+ROSE PETALS DURING LETTER
+====================================================== -->
+
+<div id="letterPetals"></div>
+
+<!-- ======================================================
+FIREWORKS FINALE
+====================================================== -->
+
+<section id="finaleSection">
+
+    <h2>
+
+        One More Surprise...
+
+    </h2>
+
+    <button id="celebrateBtn">
+
+        Celebrate 🎉
+
+    </button>
+
+    <button onclick="openGift()">
+
+        🎁 Open Your Surprise
+
+    </button>
+
+</section>
+
+<!-- ======================================================
+ENDING CREDITS
+====================================================== -->
+
+<section id="creditsSection">
+
+    <div class="credits-container">
+
+        <p>Thank You</p>
+
+        <p>For Every Smile</p>
+
+        <p>For Every Laugh</p>
+
+        <p>For Every Memory</p>
+
+        <p>For Being My Best Friend</p>
+
+        <h2>
+
+            Happy Birthday Tulasi ❤️
+
+        </h2>
+
+        <h3>
+
+            Made with Love<br>
+
+            by Your Forever Friend
+
+        </h3>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+SECRET MEMORY VAULT
+====================================================== -->
+
+<section id="memoryVault">
+
+    <button id="closeVault">
+
+        ✕
+
+    </button>
+
+    <h2>
+
+        Secret Memory Vault ❤️
+
+    </h2>
+
+    <p>
+
+        Only true best friends know this place...
+    </p>
+
+    <div class="vault-gallery">
+
+        <img src="images/vault1.jpg" alt="">
+        <img src="images/vault2.jpg" alt="">
+        <img src="images/vault3.jpg" alt="">
+
+    </div>
+
+    <div class="vault-message">
+
+        <h3>
+
+            Hidden Message
+
+        </h3>
+
+        <p>
+
+            Write your private memory here...
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- Hidden Heart for Mobile Easter Egg -->
+
+<div id="secretHeart">
+
+    ❤️
+
+</div>
+
+
+<!-- ======================================================
+FOOTER
+====================================================== -->
+
+<footer>
+
+    <p>
+
+        Happy Birthday Tulasi ❤️
+
+    </p>
+
+</footer>
+
+<section class="final-section">
+
+    <div class="final-content">
+
+        <h1>
+            Happy Birthday Tulasi ❤️
+        </h1>
+
+
+        <p>
+            A beautiful soul deserves
+            a beautiful celebration ✨
+        </p>
+
+
+        <div class="heart">
+            ❤️
+        </div>
+
+
+        <p class="final-message">
+
+            Thank you for being one of the
+            most precious chapters of my life.
+
+            Forever grateful for our friendship 🌹
+
+        </p>
+
+
+    </div>
+
+</section>
+
+
+<div class="petals"></div>
+<div class="hearts"></div>
+
+<div class="lightbox" id="lightbox">
+
+    <span class="close">
+        ✕
+    </span>
+
+
+    <img id="lightbox-img">
+
+
+</div>
+
+<!-- ======================================================
+JAVASCRIPT
+====================================================== -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
